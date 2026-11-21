@@ -2,6 +2,15 @@
 
 # Open Japan PoliTech Platform
 
+<!-- about -->
+> **このリポは何か**：日本の政治資金の流れを可視化し、政党の政策を比較し、国会の法案を追跡できる公開アプリ群。
+>
+> **What this is**: These apps visualize political funding in Japan, compare party policies, and track bills in the National Diet.
+>
+> **まず開く / Start here**：`apps/`
+<!-- /about -->
+
+
 **AIエージェント時代の政治インフラ**
 
 政党にも企業にもよらない、完全オープンな政治テクノロジー基盤
